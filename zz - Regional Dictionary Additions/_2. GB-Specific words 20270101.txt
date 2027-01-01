@@ -1,0 +1,106 @@
+﻿2027-01-01
+
+Proofing Tool GUI — GB-Specific Words
+=====================================
+This file contains a list of British English-specific words used by the
+Proofing Tool GUI when converting the British English dictionary into
+other regional English dictionaries, primarily American English (en_US).
+
+These words may have different regional equivalents or may not be
+appropriate for inclusion in the target dictionary.
+
+The purpose of publishing this list is to improve transparency,
+encourage community feedback and increase the accuracy of current
+and future dictionary releases.
+
+
+Conversion mechanism
+--------------------
+Whenever possible, British English-specific words should be handled
+through the regional EXCLUDE/REPLACE patterns for direct conversion
+to US, CA or AU English.
+
+For example:
+
+*aeroplane/=airplane/*
+
+The GB-Specific Words list complements the EXCLUDE/REPLACE mechanism
+by allowing individual lemmas to be removed from the target dictionary.
+
+
+Entry syntax and behaviour
+--------------------------
+#aeroplane
+    Entries beginning with "#" are ignored by the GB-Specific Words
+    removal mechanism because they are already handled by the
+    corresponding EXCLUDE/REPLACE patterns.
+
+aeroplane
+    Entries without a leading "#" are removed from the current .DIC
+    file when the corresponding GB-Specific Words removal button
+    is pressed.
+
+    Only the exact lemma listed is removed. These entries are not
+    interpreted as wildcard patterns.
+
+
+Regional equivalents
+--------------------
+When an entry is listed without a leading "#" and has a valid
+regional equivalent, ensure that the corresponding form is included
+in the appropriate regional APPEND (.DIC) file, if it is not already
+present in the target dictionary.
+
+
+Community contributions
+-----------------------
+Users are encouraged to report missing entries, incorrect exclusions
+and potential improvements through GitHub issues rather than pull
+requests.
+
+All proposed changes will be reviewed for possible inclusion in
+future dictionary releases.
+
+
+Complete GB-Specific Words list
+-------------------------------
+#aerogramme
+#aeroplane
+#aluminium
+#anticlockwise
+#baulk
+#behove
+#bobsleigh
+#carburettor
+#chequebook
+#chequer
+#chequerboard
+#distil
+#dustbin
+#film-goer
+#furore
+#groyne
+#hotch-potch
+#in-built
+#instil
+#kick-off
+#maths
+#motorway
+#paycheque
+#pretence
+#quarter-final
+#secateur
+#shake-out
+#shopwalker
+#slowcoach
+#smartarse
+#sombre
+#stepmum
+#succour
+#titbit
+#tranquillity
+#tyre
+#worktop
+bevvy
+flick-knife
+skidpan
