@@ -1,4 +1,39 @@
-﻿# MAGP 2026-09-01
+﻿# MAGP 2027-01-01
+Introduced the fifth generation of the English dictionaries.
+
+Major revision of the dictionary and affix infrastructure.
+
+Introduced the new conversion infrastructure developed over several
+months to migrate and generate the V5 dictionaries.
+
+Removed PFX rules and increased the use of lemmas with affix flags.
+
+Improved regional coverage and spelling-variant handling.
+
+Expanded the U.S. dictionary with less common spelling variants
+documented in Merriam-Webster.
+
+Extensively reviewed -ISE/-IZE variants and exceptions.
+
+Cleaned up the .DIC files and added missing possessives,
+plurals, inflections, and derivations.
+
+Revised and improved the .AFF files.
+
+Added and improved affix flags, including U.S.-specific flags.
+
+Added the REP entry “lie” → “ly”.
+
+Refined apostrophe handling following the removal of OCONV.
+
+Improved the hyphenation dictionaries.
+
+Major revision of the ZA dictionary, with numerous cleanups,
+corrections, and additions.
+
+
+
+# MAGP 2026-09-01
 Cleaned up the log file.
 
 Removed additional Britishisms from the US dictionary.
